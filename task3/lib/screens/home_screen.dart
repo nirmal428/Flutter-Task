@@ -25,7 +25,7 @@ class HomePage extends StatelessWidget {
                       backgroundColor: Colors.cyan,
                       child: CircleAvatar(
                         radius: 61,
-                        backgroundColor: Color(0xFF172033),
+                        backgroundColor: Color.fromARGB(255, 46, 64, 103),
                         child: Icon(
                           Icons.person,
                           size: 75,
@@ -35,7 +35,6 @@ class HomePage extends StatelessWidget {
                     ),
 
                     const SizedBox(height: 20),
-
                     const Text(
                       'Hello, I am',
                       style: TextStyle(
@@ -45,18 +44,26 @@ class HomePage extends StatelessWidget {
                     ),
 
                     const SizedBox(height: 8),
-
                     const Text(
-                      'Flutter Developer',
+                      'Nirmal Maurya',
                       style: TextStyle(
                         color: Colors.cyan,
                         fontSize: 28,
                         fontWeight: FontWeight.bold,
                       ),
+                    ),  
+
+                    const SizedBox(height: 8),
+                    const Text(
+                      'Flutter Developer',
+                      style: TextStyle(
+                        color: Colors.cyan,
+                        fontSize: 20,
+                        fontWeight: FontWeight.bold,
+                      ),
                     ),
 
                     const SizedBox(height: 10),
-
                     const Text(
                       'Building beautiful and user-friendly applications.',
                       textAlign: TextAlign.center,
@@ -82,7 +89,6 @@ class HomePage extends StatelessWidget {
               ),
 
               const SizedBox(height: 12),
-
               const Text(
                 'I am a passionate developer interested in Flutter, '
                 'Artificial Intelligence and Machine Learning. '

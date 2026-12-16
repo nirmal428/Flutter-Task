@@ -32,11 +32,6 @@ class CustomNavBar extends StatelessWidget {
       showUnselectedLabels: true,
 
       items: const [
-        BottomNavigationBarItem(
-          icon: Icon(Icons.home_outlined),
-          activeIcon: Icon(Icons.home),
-          label: 'Home',
-        ),
 
         BottomNavigationBarItem(
           icon: Icon(Icons.person_outline),

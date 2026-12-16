@@ -15,8 +15,6 @@ class SkillScreen extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-
-            // Page Heading
             const Text(
               'My Skills',
               style: TextStyle(
@@ -27,7 +25,6 @@ class SkillScreen extends StatelessWidget {
             ),
 
             const SizedBox(height: 10),
-
             const Text(
               'Technologies and tools I use to build '
               'applications and solve problems.',
@@ -39,8 +36,6 @@ class SkillScreen extends StatelessWidget {
             ),
 
             const SizedBox(height: 30),
-
-            // Programming Languages
             skillCategory(
               title: 'Programming Languages',
               icon: Icons.code,

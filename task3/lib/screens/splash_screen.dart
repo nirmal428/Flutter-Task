@@ -15,7 +15,7 @@ class _SplashScreenState extends State<SplashScreen> {
   void initState() {
     super.initState();
 
-    Future.delayed(const Duration(seconds: 2), () {
+    Future.delayed(const Duration(seconds: 4), () {
       if (!mounted) return;
 
       Navigator.pushReplacement(
@@ -30,7 +30,7 @@ class _SplashScreenState extends State<SplashScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: const Color(0xFF0B1220),
+      backgroundColor: const Color.fromARGB(255, 15, 27, 52),
 
       body: Center(
         child: Column(
@@ -68,7 +68,7 @@ class _SplashScreenState extends State<SplashScreen> {
             const SizedBox(height: 10),
 
             const Text(
-              "Build. Create. Innovate",
+              "Learn. Build. Innovate",
               style: TextStyle(
                 fontSize: 15,
                 color: Colors.white,
@@ -77,7 +77,6 @@ class _SplashScreenState extends State<SplashScreen> {
             ),
 
             const SizedBox(height: 40),
-
             const SizedBox(
               height: 30,
               width: 30,
