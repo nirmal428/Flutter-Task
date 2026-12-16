@@ -9,6 +9,8 @@ class ProjectScreen extends StatelessWidget {
     return Scaffold(
       backgroundColor: const Color(0xFF0B1220),
 
+      appBar: AppBar(title: Text("My Project"),automaticallyImplyActions: true,),
+
       body: SingleChildScrollView(
         padding: const EdgeInsets.all(20),
 
