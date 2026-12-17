@@ -1,8 +1,15 @@
 
 import 'package:flutter/material.dart';
+import 'package:task3/screens/home_screen.dart';
+
 
 class ContactScreen extends StatefulWidget {
-  const ContactScreen({super.key});
+  final VoidCallback onBack;
+
+  const ContactScreen({
+    super.key,
+    required this.onBack,
+  });
 
   @override
   State<ContactScreen> createState() => _ContactScreenState();
@@ -52,6 +59,26 @@ class _ContactScreenState extends State<ContactScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: const Color(0xFF0B1220),
+
+      appBar: AppBar(
+        backgroundColor: const Color(0xFF0B1220),
+        foregroundColor: Colors.white,
+        elevation: 0,
+
+        title: const Text(
+          "Contact Me",
+          style: TextStyle(
+            fontWeight: FontWeight.bold,
+          ),
+        ),
+        leading: IconButton(
+        icon: const Icon(Icons.arrow_back),
+        onPressed: (){
+          Navigator.push(context, MaterialPageRoute(builder: (context) => HomePage()));
+        },),
+      ),
+
+
 
       body: SingleChildScrollView(
         padding: const EdgeInsets.all(20),

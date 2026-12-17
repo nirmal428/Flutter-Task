@@ -37,9 +37,11 @@ class HomePage extends StatelessWidget {
                     
 
                     const SizedBox(height: 20),
-                   ElevatedButton(onPressed: (){
+                    ElevatedButton(onPressed: (){
                     Navigator.push(context,MaterialPageRoute(builder: (context)=> ProjectScreen()));
                    }, child: Text('Login')),
+
+                   
                     const Text(
                       'Hello, I am',
                       style: TextStyle(
@@ -83,7 +85,7 @@ class HomePage extends StatelessWidget {
 
               const SizedBox(height: 35),
 
-              // About Section
+              
               const Text(
                 'About Me',
                 style: TextStyle(
@@ -108,7 +110,6 @@ class HomePage extends StatelessWidget {
 
               const SizedBox(height: 30),
 
-              // Skills Section
               const Text(
                 'My Skills',
                 style: TextStyle(
@@ -119,7 +120,6 @@ class HomePage extends StatelessWidget {
               ),
 
               const SizedBox(height: 15),
-
               Wrap(
                 spacing: 10,
                 runSpacing: 10,

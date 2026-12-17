@@ -1,5 +1,7 @@
 
 import 'package:flutter/material.dart';
+import 'package:task3/screens/home_screen.dart';
+
 
 class ProjectScreen extends StatelessWidget {
   const ProjectScreen({super.key});
@@ -9,7 +11,13 @@ class ProjectScreen extends StatelessWidget {
     return Scaffold(
       backgroundColor: const Color(0xFF0B1220),
 
-      appBar: AppBar(title: Text("My Project"),automaticallyImplyActions: true,),
+      appBar: AppBar(title: Text("Projects"),
+      leading: IconButton(
+        icon: const Icon(Icons.arrow_back),
+        onPressed: (){
+          Navigator.push(context, MaterialPageRoute(builder: (context) => HomePage()));
+        },),
+      ),
 
       body: SingleChildScrollView(
         padding: const EdgeInsets.all(20),
@@ -17,19 +25,7 @@ class ProjectScreen extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-
-            // Page Heading
-            const Text(
-              'My Projects',
-              style: TextStyle(
-                color: Colors.cyan,
-                fontSize: 28,
-                fontWeight: FontWeight.bold,
-              ),
-            ),
-
             const SizedBox(height: 10),
-
             const Text(
               'Here are some projects I have developed '
               'using different technologies.',

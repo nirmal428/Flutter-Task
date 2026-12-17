@@ -1,5 +1,6 @@
 
 import 'package:flutter/material.dart';
+import 'package:task3/screens/home_screen.dart';
 
 class SkillScreen extends StatelessWidget {
   const SkillScreen({super.key});
@@ -9,7 +10,13 @@ class SkillScreen extends StatelessWidget {
     return Scaffold(
       backgroundColor: const Color(0xFF0B1220),
 
-      appBar: AppBar(title: Text("My Skills"),automaticallyImplyActions: true,),
+      appBar: AppBar(title: Text("My Skills"),
+      leading: IconButton(
+        icon: const Icon(Icons.arrow_back),
+        onPressed: (){
+          Navigator.push(context, MaterialPageRoute(builder: (context) => HomePage()));
+        },),
+      ),
 
       body: SingleChildScrollView(
         padding: const EdgeInsets.all(20),
@@ -17,15 +24,6 @@ class SkillScreen extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            const Text(
-              'My Skills',
-              style: TextStyle(
-                color: Colors.cyan,
-                fontSize: 28,
-                fontWeight: FontWeight.bold,
-              ),
-            ),
-
             const SizedBox(height: 10),
             const Text(
               'Technologies and tools I use to build '

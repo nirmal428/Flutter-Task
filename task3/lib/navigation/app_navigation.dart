@@ -17,26 +17,8 @@ class AppNavigation extends StatefulWidget {
 
 class _AppNavigationState extends State<AppNavigation> {
 
-  // Current selected page
   int selectedIndex = 0;
 
-  // All application pages
-  final List<Widget> pages = [
-    const HomePage(),
-    const ProjectScreen(),
-    const SkillScreen(),
-    const ContactScreen(),
-  ];
-
-  // Page titles
-  final List<String> pageTitles = [
-    'Home',
-    'Projects',
-    'Skills',
-    'Contact',
-  ];
-
-  // Change selected page
   void onItemTapped(int index) {
     setState(() {
       selectedIndex = index;
@@ -45,23 +27,41 @@ class _AppNavigationState extends State<AppNavigation> {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
 
-      // AppBar
+    final List<Widget> pages = [
+      const HomePage(),
+      const ProjectScreen(),
+      const SkillScreen(),
+
+      ContactScreen(
+        onBack: () {
+          setState(() {
+            selectedIndex = 0;
+          });
+        },
+      ),
+    ];
+
+    final List<String> pageTitles = [
+      'Home',
+      'Projects',
+      'Skills',
+      'Contact',
+    ];
+
+    return Scaffold(
       appBar: CustomAppBar(
         title: pageTitles[selectedIndex],
       ),
 
-      // Drawer
+      
       drawer: CustomDrawer(
         selectedIndex: selectedIndex,
         onItemSelected: onItemTapped,
       ),
 
-      // Display selected page
       body: pages[selectedIndex],
 
-      // Bottom Navigation Bar
       bottomNavigationBar: CustomNavBar(
         selectedIndex: selectedIndex,
         onItemSelected: onItemTapped,
