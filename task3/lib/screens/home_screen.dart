@@ -1,8 +1,9 @@
 
 import 'package:flutter/material.dart';
-import 'package:task3/screens/project_screen.dart';
+import 'package:task3/screens/login.dart';
  
 class HomePage extends StatelessWidget {
+
   const HomePage({super.key});
 
   @override
@@ -38,7 +39,7 @@ class HomePage extends StatelessWidget {
 
                     const SizedBox(height: 20),
                     ElevatedButton(onPressed: (){
-                    Navigator.push(context,MaterialPageRoute(builder: (context)=> ProjectScreen()));
+                    Navigator.push(context,MaterialPageRoute(builder: (context)=> LoginScreen()));
                    }, child: Text('Login')),
 
                    

@@ -32,12 +32,9 @@ class _AppNavigationState extends State<AppNavigation> {
       const HomePage(),
       const ProjectScreen(),
       const SkillScreen(),
-
       ContactScreen(
         onBack: () {
-          setState(() {
-            selectedIndex = 0;
-          });
+          onItemTapped(0);
         },
       ),
     ];
@@ -54,13 +51,15 @@ class _AppNavigationState extends State<AppNavigation> {
         title: pageTitles[selectedIndex],
       ),
 
-      
       drawer: CustomDrawer(
         selectedIndex: selectedIndex,
         onItemSelected: onItemTapped,
       ),
 
-      body: pages[selectedIndex],
+      body: IndexedStack(
+        index: selectedIndex,
+        children: pages,
+      ),
 
       bottomNavigationBar: CustomNavBar(
         selectedIndex: selectedIndex,
