@@ -108,9 +108,15 @@ class _ForgetPasswordScreenState
               TextField(
                 controller: emailController,
                 keyboardType: TextInputType.emailAddress,
+                textInputAction: TextInputAction.next,
+
+                    autofillHints: const [
+                      AutofillHints.email,
+                    ],
+
                 style: const TextStyle(color: Colors.white),
                 decoration: InputDecoration(
-                  hintText: "Enter your email",
+                  hintText: "nirmal@gmaol.com",
                   hintStyle:
                       const TextStyle(color: Colors.white54),
                   prefixIcon: const Icon(

@@ -62,8 +62,6 @@ class _LoginScreenState extends State<LoginScreen> {
                 crossAxisAlignment: CrossAxisAlignment.start,
 
                 children: [
-
-                  // Login Icon
                   const Center(
                     child: Icon(
                       Icons.lock_outline,
