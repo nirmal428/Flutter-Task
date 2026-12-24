@@ -38,14 +38,12 @@ class _SplashScreenState extends State<SplashScreen> {
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
 
-            // App Logo
+            
             const AppLogo(size: 100),
 
             const SizedBox(height: 20),
-
-            // App Name
             const Text(
-              'SocialHi',
+              'PiCy',
               style: TextStyle(
                 fontSize: 32,
                 fontWeight: FontWeight.bold,

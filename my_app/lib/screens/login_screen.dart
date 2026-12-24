@@ -1,6 +1,8 @@
 
 import 'package:flutter/material.dart';
 import 'home_screen.dart';
+import 'forget_password_screen.dart';
+import 'registration_screen.dart';
 import '../widgets/app_logo.dart';
 import '../utils/validators.dart';
 
@@ -167,7 +169,7 @@ class _LoginScreenState extends State<LoginScreen> {
                           context,
                           MaterialPageRoute(
                             builder: (context) =>
-                                const HomeScreen(),
+                                const ForgetPasswordScreen(),
                           ),
                         );
                       },
@@ -230,7 +232,7 @@ class _LoginScreenState extends State<LoginScreen> {
                             context,
                             MaterialPageRoute(
                               builder: (context) =>
-                                  const HomeScreen(),
+                                  const RegistrationScreen(),
                             ),
                           );
                         },

@@ -1,4 +1,3 @@
-
 import 'package:flutter/material.dart';
 
 class AppLogo extends StatelessWidget {
@@ -24,10 +23,17 @@ class AppLogo extends StatelessWidget {
         ),
       ),
 
-      child: Icon(
-        Icons.forum_rounded,
-        color: Colors.white,
-        size: size * 0.52,
+      child: ClipRRect(
+        borderRadius: BorderRadius.circular(
+          size * 0.30,
+        ),
+
+        child: Image.asset(
+          'assets/images/app_logo.png',
+          width: size,
+          height: size,
+          fit: BoxFit.contain,
+        ),
       ),
     );
   }
