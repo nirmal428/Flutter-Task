@@ -137,41 +137,42 @@ class HomeFeed extends StatelessWidget {
         const SizedBox(height: 20),
 
         // Posts
-        const PostCard(
-          username: 'Nirmal Maurya',
+        PostCard(
+          username: 'Suraj',
           time: '15 minutes ago',
           caption: 'Enjoying my day! Have a wonderful day everyone. 😊',
           likes: '128k',
-          icon: Icons.person_4_outlined,
-          color: Color(0xFFE5DDF8),
+          imagePath: 'lib/assets/image/nirmal.png',
+          color: const Color(0xFFE5DDF8),
+          avatarPath: 'lib/assets/image/nirmal.png',
         ),
 
         const SizedBox(height: 16),
-
-        const PostCard(
+        PostCard(
           username: 'Anjali Verma',
           time: '1 hour ago',
-          caption: 'flowwer and music make my day better 🌹',
+          caption: "It's my b'day🎂🌹" ,
           likes: '8.6M',
-          icon: Icons.face_3_outlined,
-          color: Color(0xFFF8E7D9),
+          imagePath: 'lib/assets/image/aj.png',
+          color: const Color(0xFFF8E7D9),
+          avatarPath: 'lib/assets/image/aj.png',
         ),
-        const SizedBox(height: 16),
 
-        const PostCard(
-          username: 'Priyanshi Verma',
+        const SizedBox(height: 16),
+        PostCard(
+          username: 'Nirmal Maurya',
           time: '1 hour ago',
           caption: 'Coffee and music make my day better! ☕',
-          likes: '8',
-          icon: Icons.local_cafe,
-          color: Color(0xFFF8E7D9),
+          likes: '5.1M',
+          color: const Color(0xFFF8E7D9),
+          avatarPath: 'lib/assets/image/dp.png',
+          imagePath: 'lib/assets/image/dp.png',
         ),
       ],
     );
   }
 }
 
-// STORY WIDGET
 class StoryItem extends StatelessWidget {
   final String name;
   final IconData icon;
@@ -213,15 +214,15 @@ class StoryItem extends StatelessWidget {
   }
 }
 
-// POST CARD WIDGET
 class PostCard extends StatelessWidget {
 
   final String username;
   final String time;
   final String caption;
   final String likes;
-  final IconData icon;
+  final String imagePath;
   final Color color;
+  final String avatarPath;
 
   const PostCard({
     super.key,
@@ -229,8 +230,9 @@ class PostCard extends StatelessWidget {
     required this.time,
     required this.caption,
     required this.likes,
-    required this.icon,
+    required this.imagePath,
     required this.color,
+    required this.avatarPath,
   });
 
   @override
@@ -243,9 +245,11 @@ class PostCard extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
+
           ListTile(
-            leading: const CircleAvatar(
-              child: Icon(Icons.person),
+            leading: CircleAvatar(
+              radius: 23,
+              backgroundImage: AssetImage(avatarPath),
             ),
 
             title: Text(
@@ -260,7 +264,6 @@ class PostCard extends StatelessWidget {
             trailing: const Icon(Icons.more_horiz),
           ),
 
-          // Caption
           Padding(
             padding: const EdgeInsets.symmetric(horizontal: 16),
             child: Text(caption),
@@ -268,20 +271,14 @@ class PostCard extends StatelessWidget {
 
           const SizedBox(height: 14),
 
-          // Post Image Placeholder
-          Container(
-            height: 180,
+          // Post Image
+          Image.asset(
+            imagePath,
+            height: 250,
             width: double.infinity,
-            color: color,
-
-            child: Icon(
-              icon,
-              size: 90,
-              color: const Color(0xFF6750A4),
-            ),
+            fit: BoxFit.cover,
           ),
 
-          // Like and Comment Buttons
           Row(
             children: [
 
@@ -310,3 +307,5 @@ class PostCard extends StatelessWidget {
     );
   }
 }
+
+ 
