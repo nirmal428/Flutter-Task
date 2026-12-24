@@ -43,7 +43,7 @@ class _SplashScreenState extends State<SplashScreen> {
 
             const SizedBox(height: 20),
             const Text(
-              'PiCy',
+              'SocialHi',
               style: TextStyle(
                 fontSize: 32,
                 fontWeight: FontWeight.bold,

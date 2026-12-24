@@ -6,34 +6,27 @@ class AppLogo extends StatelessWidget {
     this.size = 76,
   });
 
-  // Logo size
   final double size;
 
   @override
   Widget build(BuildContext context) {
-    return Container(
+    return SizedBox(
       width: size,
       height: size,
+      child: Image.asset(
+        'lib/assets/image/logo.png',
+        width: size,
+        height: size,
+        fit: BoxFit.contain,
 
-      decoration: BoxDecoration(
-        color: const Color(0xFF6750A4),
+        errorBuilder: (context, error, stackTrace) {
+          debugPrint('LOGO ERROR: $error');
 
-        borderRadius: BorderRadius.circular(
-          size * 0.30,
-        ),
-      ),
-
-      child: ClipRRect(
-        borderRadius: BorderRadius.circular(
-          size * 0.30,
-        ),
-
-        child: Image.asset(
-          'assets/images/app_logo.png',
-          width: size,
-          height: size,
-          fit: BoxFit.contain,
-        ),
+          return const Icon(
+            Icons.error_outline,
+            color: Colors.red,
+          );
+        },
       ),
     );
   }
