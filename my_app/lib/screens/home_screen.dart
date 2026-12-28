@@ -153,9 +153,9 @@ class HomeFeed extends StatelessWidget {
           time: '1 hour ago',
           caption: "It's my b'day🎂🌹" ,
           likes: '8.6M',
-          imagePath: 'lib/assets/image/aj.png',
+          imagePath: 'lib/assets/image/logo.png',
           color: const Color(0xFFF8E7D9),
-          avatarPath: 'lib/assets/image/aj.png',
+          avatarPath: 'lib/assets/image/logo.png',
         ),
 
         const SizedBox(height: 16),
