@@ -13,20 +13,20 @@ class RegistrationScreen extends StatefulWidget {
 
 class _RegistrationScreenState extends State<RegistrationScreen> {
 
-  // Form Key
+
   final _formKey = GlobalKey<FormState>();
 
-  // Text Controllers
+  
   final nameController = TextEditingController();
   final emailController = TextEditingController();
   final otpController = TextEditingController();
   final passwordController = TextEditingController();
   final confirmPasswordController = TextEditingController();
 
-  // Registration Steps
+
   int currentStep = 1;
 
-  // Password Visibility
+
   bool isPasswordVisible = false;
   bool isConfirmPasswordVisible = false;
 
@@ -40,17 +40,14 @@ class _RegistrationScreenState extends State<RegistrationScreen> {
     super.dispose();
   }
 
-  // STEP 1: Send OTP
+  
   void sendOtp() {
-
     if (!_formKey.currentState!.validate()) {
       return;
     }
-
     setState(() {
       currentStep = 2;
     });
-
     ScaffoldMessenger.of(context).showSnackBar(
       const SnackBar(
         content: Text('Demo: OTP step opened successfully'),
@@ -58,17 +55,12 @@ class _RegistrationScreenState extends State<RegistrationScreen> {
     );
   }
 
-  // STEP 2: Verify OTP
   void verifyOtp() {
-
-    // OTP validation is not required for this demo.
-
     setState(() {
       currentStep = 3;
     });
   }
 
-  // STEP 3: Complete Registration
   void completeRegistration() {
 
     if (!_formKey.currentState!.validate()) {
@@ -81,7 +73,6 @@ class _RegistrationScreenState extends State<RegistrationScreen> {
       ),
     );
 
-    // Go back to Login Screen
     Navigator.pushAndRemoveUntil(
       context,
       MaterialPageRoute(
@@ -160,7 +151,6 @@ class _RegistrationScreenState extends State<RegistrationScreen> {
                 // STEP 1: NAME AND EMAIL
                 if (currentStep == 1) ...[
 
-                  // Full Name
                   TextFormField(
                     controller: nameController,
 
@@ -190,7 +180,7 @@ class _RegistrationScreenState extends State<RegistrationScreen> {
 
                   const SizedBox(height: 20),
 
-                  // Email
+                  
                   TextFormField(
                     controller: emailController,
 
@@ -214,7 +204,6 @@ class _RegistrationScreenState extends State<RegistrationScreen> {
 
                   const SizedBox(height: 25),
 
-                  // Send OTP Button
                   SizedBox(
                     height: 52,
 
@@ -238,7 +227,6 @@ class _RegistrationScreenState extends State<RegistrationScreen> {
                   ),
                 ],
 
-                // STEP 2: OTP
                 if (currentStep == 2) ...[
 
                   TextFormField(
@@ -297,10 +285,8 @@ class _RegistrationScreenState extends State<RegistrationScreen> {
                   ),
                 ],
 
-                // STEP 3: PASSWORD
                 if (currentStep == 3) ...[
 
-                  // Password
                   TextFormField(
                     controller: passwordController,
 
@@ -338,7 +324,6 @@ class _RegistrationScreenState extends State<RegistrationScreen> {
 
                   const SizedBox(height: 20),
 
-                  // Confirm Password
                   TextFormField(
                     controller: confirmPasswordController,
 
@@ -381,7 +366,6 @@ class _RegistrationScreenState extends State<RegistrationScreen> {
 
                   const SizedBox(height: 25),
 
-                  // Complete Registration
                   SizedBox(
                     height: 52,
 
@@ -407,7 +391,6 @@ class _RegistrationScreenState extends State<RegistrationScreen> {
 
                 const SizedBox(height: 20),
 
-                // Already have account
                 if (currentStep == 1)
                   Row(
                     mainAxisAlignment: MainAxisAlignment.center,
