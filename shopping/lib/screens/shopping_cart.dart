@@ -127,7 +127,6 @@ class ShoppingCartPage extends StatelessWidget {
                     ),
 
                     const SizedBox(height: 14),
-
                     CheckoutButton(
                       onPressed: () {
                         ScaffoldMessenger.of(context).showSnackBar(
