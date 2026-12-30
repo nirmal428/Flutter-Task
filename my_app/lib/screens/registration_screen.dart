@@ -25,8 +25,6 @@ class _RegistrationScreenState extends State<RegistrationScreen> {
 
 
   int currentStep = 1;
-
-
   bool isPasswordVisible = false;
   bool isConfirmPasswordVisible = false;
 
@@ -40,7 +38,6 @@ class _RegistrationScreenState extends State<RegistrationScreen> {
     super.dispose();
   }
 
-  
   void sendOtp() {
     if (!_formKey.currentState!.validate()) {
       return;
@@ -108,7 +105,6 @@ class _RegistrationScreenState extends State<RegistrationScreen> {
 
                 const SizedBox(height: 15),
 
-                // Registration Icon
                 const Icon(
                   Icons.person_add_alt_1_rounded,
                   size: 75,
@@ -148,7 +144,6 @@ class _RegistrationScreenState extends State<RegistrationScreen> {
 
                 const SizedBox(height: 30),
 
-                // STEP 1: NAME AND EMAIL
                 if (currentStep == 1) ...[
 
                   TextFormField(
@@ -247,7 +242,6 @@ class _RegistrationScreenState extends State<RegistrationScreen> {
                       ),
                     ),
 
-                    // No OTP validation for now.
                   ),
 
                   const SizedBox(height: 25),
@@ -416,7 +410,6 @@ class _RegistrationScreenState extends State<RegistrationScreen> {
                       ),
                     ],
                   ),
-
               ],
             ),
           ),
